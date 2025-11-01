@@ -1,0 +1,36 @@
+
+# .gitignore
+
+# -----------------
+# macOS System Files
+# -----------------
+# These are invisible system files created by macOS Finder.
+.DS_Store
+
+# -----------------
+# Generated Files
+# -----------------
+# This file is created by the Python script, so we don't need to track it.
+# We can always re-generate it by running the script.
+file-manifest.txt
+
+# -----------------
+# Personal/Temporary Files
+# -----------------
+# Ignore any temporary notes or secret files you might create.
+*.tmp
+notes.txt
+secrets.txt
+file-generated_manifest.txt
+
+# -----------------
+# Folders
+# -----------------
+# Ignore a potential 'node_modules' folder if you ever use npm,
+# or a 'temp' folder for miscellaneous files.
+node_modules/
+temp/
+input_journal_entries/
+parsed_journal_entries/
+Journal_Viewer/__pycache__/
+Journal_Viewer/generated_manifests/
