@@ -30,6 +30,7 @@ file-generated_manifest.txt
 # or a 'temp' folder for miscellaneous files.
 node_modules/
 temp/
+input_journal_files/
 input_journal_entries/
 parsed_journal_entries/
 Journal_Viewer/__pycache__/
